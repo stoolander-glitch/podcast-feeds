@@ -9,6 +9,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/99e7d96c119101daaaafb50096580d60.jpg"/>
 <atom:link href="https://stoolander-glitch.github.io/podcast-feeds/spaced-out-radio.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" type="application/rss+xml"/>
 <item>
 <title>Bigfoot, Dogman &amp; Mothman: The Strangest Encounters of 2026 (Ad-Free)</title>
 <description>November 30, 2026 -  Lon Strickler
